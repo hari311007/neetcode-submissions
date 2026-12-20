@@ -1,4 +1,4 @@
-class Solution:
+class Solution:#sol
     def search(self, nums: List[int], target: int) -> int:
         n=len(nums)
         left=0
